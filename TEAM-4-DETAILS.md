@@ -1,6 +1,6 @@
 Need statement : Game machine
 
-|Sl.no| Name    | Roll no| Place    |
+|Sl.no| Name    | Roll no| Place    | SRN
 |-----|---------|--------|----------|
 |1.   |Shreya   | 1652   |Dharwad   |
 |2.   |Nandita  | 16     |Davangere | 
